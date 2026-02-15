@@ -1,0 +1,1 @@
+Welcome to the FNF-Pygame wiki! It will soon be hosted on [the new site](https://acap09.github.io/FNF-Pygame/).
